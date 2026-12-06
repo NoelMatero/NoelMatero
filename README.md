@@ -7,11 +7,6 @@
   </a>
 </h1>
 
-```console
-noelmatero@fedora:~$ whoami
-18yo swe. enthusiastic about understanding how things work under the hood - love low level things and rust 
-```
-
 <h1 align="center">Favourite Projects:</h1>
 
 <h3 align="center">
@@ -42,10 +37,6 @@ noelmatero@fedora:~$ whoami
     <img src="https://skillicons.dev/icons?i=linux,neovim,bash,rust,docker,git" />
   </a>
 </p>
-
-<h1 align="center">About me:</h1>
-
-In high school for now, been planning what to do next. Feel free to contact me !  
 
 <h2 align="center">Get in Touch</h2>
 <p align="center">
